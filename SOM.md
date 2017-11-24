@@ -6,7 +6,7 @@
   
 Neurons or nodes are organized in an array (or lattice), which is typically 1-D or 2-D. All the neurons are connected fully to the input vector. There are no lateral connections among the neurons. Each node has a unique topological position and a weight vector having same dimension as the input vector.  
 
-**_From the context of image compression using vector quantization, `n` is the dimension of each image block. The number of neurons in the lattice is the number of clusters the image vectors are divided into._**  
+**_From the context of image compression using vector quantization, `n` is the dimension of each image block. The number of neurons in the lattice is the number of vectors in the codebook._**  
 
 ## Algorithm  
 1. **Weight initialization**  
